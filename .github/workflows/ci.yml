@@ -20,5 +20,5 @@ jobs:
       - name: Run Dagger checks
         uses: dagger/dagger-for-github@v8.4.1
         with:
-          version: v1.0.0-beta.25
+          version: 1.0.1
           verb: check
